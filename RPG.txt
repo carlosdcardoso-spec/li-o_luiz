@@ -1,0 +1,33 @@
+// Carlos Daniel
+
+ 
+    
+        string heroi = "Herói";
+        string inimigo = "Inimigo";
+
+        int vidaHeroi = 100;
+        int vidaInimigo = 100;
+        
+        int ataqueHeroi = 30;
+        int ataqueInimigo = 25;
+
+        long defesaHeroi = 5;
+        long defesaInimigo = 4;
+
+        float porcentCriticoHeroi = 0.5f;
+        double porcentCriticoInimigo = 0.3;
+
+        int danoHeroi = ataqueHeroi - (int)defesaInimigo;
+        int danoInimigo = ataqueInimigo - (int)defesaHeroi;
+
+        vidaInimigo = vidaInimigo - danoHeroi;
+        vidaHeroi = vidaHeroi - danoInimigo;
+
+        bool heroiSobreviveu = vidaHeroi > 0;
+        bool inimigoSobreviveu = vidaInimigo > 0;
+
+        Console.WriteLine($"{heroi} atacou e deixou vida do inimigo em {vidaInimigo}");
+        Console.WriteLine($"{inimigo} atacou e deixou vida do heroi em {vidaHeroi}");
+        Console.WriteLine($"Heroi vivo? {heroiSobreviveu}");
+        Console.WriteLine($"Inimigo vivo? {inimigoSobreviveu}");
+  
